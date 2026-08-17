@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink-950 text-slate-200 font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-white;
+  }
+
+  ::selection {
+    @apply bg-amber-500/30 text-white;
+  }
+}
+
+@layer components {
+  .section {
+    @apply mx-auto max-w-content px-5 sm:px-8 py-16 sm:py-22;
+  }
+
+  .section-eyebrow {
+    @apply text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-amber-400;
+  }
+
+  .section-title {
+    @apply mt-3 text-3xl sm:text-4xl font-bold;
+  }
+
+  .section-intro {
+    @apply mt-4 max-w-2xl text-slate-400 text-base sm:text-lg;
+  }
+
+  .card {
+    @apply bg-ink-900 border border-white/5 rounded-2xl shadow-card;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors duration-200;
+  }
+
+  .btn-primary {
+    @apply btn bg-amber-500 text-ink-950 hover:bg-amber-400;
+  }
+
+  .btn-secondary {
+    @apply btn bg-white/5 text-white border border-white/10 hover:bg-white/10;
+  }
+
+  .tag {
+    @apply inline-flex items-center rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs font-medium text-slate-300;
+  }
+
+  .protected-image {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  .flash-highlight {
+    animation: flash-highlight-ring 1.6s ease-out 1;
+  }
+}
+
+@keyframes flash-highlight-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(232, 165, 46, 0.55);
+    border-color: rgba(232, 165, 46, 0.7);
+  }
+  60% {
+    box-shadow: 0 0 0 18px rgba(232, 165, 46, 0);
+    border-color: rgba(232, 165, 46, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(232, 165, 46, 0);
+    border-color: rgba(255, 255, 255, 0.05);
+  }
+}

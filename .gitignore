@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+npm-debug.log*
+
+# Raw source assets — NEVER commit originals to a public repo.
+# Only processed/watermarked output in public/images is committed.
+/Power BI/
+/Web Scraping/
+/Certificates/
+/Interpersonal and Leadership Skills Conferences-Soft Skills Developement/
+/Upwork Client Feedback/
+/Convocation Image.jfif
+/Professional Profile Photo.jpeg
+/Yasir Malik-Resume.pdf
+
+# Generated image output (rebuilt locally via npm run process-images,
+# but committed to public/ so GitHub Pages can serve it — see public/images/.gitkeep)
